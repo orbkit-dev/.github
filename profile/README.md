@@ -41,8 +41,12 @@ All of them go to one place, the repository [community](https://github.com/orbki
 
 ### Proudly vibecoded
 
-OrbKit is made by one person and a lot of Claude. The maintainer decides what gets built and tries it on real consoles; AI agents write most of the
-code and the documents, this page included. We say so because you should know, and the measurements, tests and reasons are published so that you
-can check.
+OrbKit is my project, and I make it with a lot of Claude. I decide what gets built, how the parts fit together and which shortcuts I don't
+want to see in the code. AI agents follow that and write most of the code and the documents, this page too. I ask why, send things back
+when they don't make sense to me, and then play the games on my own consoles to see if it really works.
+
+The facts about the consoles are not something an LLM made up. The sizes, layouts and limits that the SDK depends on are measured on a real
+PlayStation 4 and PlayStation 5, and the functions in the headers are worked out from the consoles' own libraries. The measurements and the
+tests are public, so you can check them yourself.
 
 <sub>OrbKit is not affiliated with or endorsed by Sony. "PlayStation" is a trademark of Sony Interactive Entertainment Inc.</sub>
