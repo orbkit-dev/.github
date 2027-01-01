@@ -35,6 +35,10 @@ flowchart LR
   S --> P[your program on PS4 and PS5]
 ```
 
+### Questions and bug reports
+
+All of them go to one place, the repository [community](https://github.com/orbkit-dev/community): [issues](https://github.com/orbkit-dev/community/issues) for what does not work, [discussions](https://github.com/orbkit-dev/community/discussions) for questions and ideas.
+
 ### Proudly vibecoded
 
 OrbKit is made by one person and a lot of Claude. The maintainer decides what gets built and tries it on real consoles; AI agents write most of the
